@@ -1,0 +1,1 @@
+This web app was created to add, change or delete tasks. This way you have an overview of your pending tasks.
